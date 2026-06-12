@@ -1,0 +1,18 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f5f5;color:#222}
+.container{width:90%;max-width:1200px;margin:auto}
+header{background:#0f2747;color:#fff;padding:20px 0}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.hero{background:#0f2747;color:#fff;padding:100px 20px;text-align:center}
+.hero h1{font-size:3rem;margin-bottom:20px}
+.btn{background:#c89b3c;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none}
+section{padding:60px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card h3,.card p{padding:10px}
+.contato form{display:flex;flex-direction:column;gap:10px}
+input,button{padding:12px}
+button{background:#0f2747;color:white;border:none}
+footer{background:#0f2747;color:#fff;text-align:center;padding:20px}
